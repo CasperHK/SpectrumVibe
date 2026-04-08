@@ -30,18 +30,20 @@
 
 ## 🚀 快速開始
 1. 安裝環境
-```bash
-bun install
-```
+    ```bash
+    bun install
+    ```
 
 2. 啟動 Vibe 開發
-```bash
-bun dev          # 啟動全端環境
-bun typecheck    # 確保 AI vibe 出來的代碼符合 57 題的 Schema 規範
-```
+    ```bash
+    bun dev          # 啟動全端環境
+    bun typecheck    # 確保 AI vibe 出來的代碼符合 57 題的 Schema 規範
+    ```
 
 3. 開發鐵律 (每次讓 AI 生成前複製)
-"你是 VibeStack 專家，請嚴格遵守 Contract-First。先在 shared 定義 57 題的 ArkType，再用 Eden Treaty 連接前端。UI 必須是 Mobile-First 一頁一題。"
+    ```test
+    你是 VibeStack 專家，請嚴格遵守 Contract-First。先在 shared 定義 57 題的 ArkType，再用 Eden Treaty 連接前端。UI 必須是 Mobile-First 一頁一題。
+    ```
 
 ## 📊 評估規則說明
 本 App 嚴格遵循 思宇醫生 (Dr. Simon Siu) 提供的評分標準：
